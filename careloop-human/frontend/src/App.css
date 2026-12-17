@@ -1,0 +1,568 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172b4d;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, a { font: inherit; }
+button { cursor: pointer; }
+.app { min-height: 100vh; overflow: hidden; }
+
+.navbar {
+  height: 78px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e8eef5;
+}
+
+.logo {
+  font: 800 22px 'Manrope', sans-serif;
+  letter-spacing: -1px;
+  color: #122b49;
+}
+.logo span { color: #14a89e; }
+
+.navbar nav { display: flex; gap: 34px; }
+.navbar nav a {
+  color: #53657a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.navbar nav a:hover { color: #0d9d93; }
+
+.nav-button, .primary-button {
+  border: 0;
+  border-radius: 9px;
+  padding: 13px 21px;
+  color: #fff;
+  background: #0d9d93;
+  font-weight: 700;
+  box-shadow: 0 7px 18px #0d9d9329;
+}
+.nav-button:hover, .primary-button:hover { background: #087f78; }
+
+.hero {
+  padding: 90px 9% 82px;
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 70px;
+  align-items: center;
+  background: radial-gradient(circle at 85% 25%, #d7f4ef 0, transparent 29%), linear-gradient(135deg, #f5fbff, #eef8f7);
+}
+
+.tagline {
+  display: inline-block;
+  color: #0b9d92;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  max-width: 680px;
+  margin: 18px 0;
+  color: #122b49;
+  font: 800 clamp(40px, 5vw, 64px)/1.08 'Manrope', sans-serif;
+  letter-spacing: -2.8px;
+}
+.hero h1 span { display: block; color: #0c9f95; }
+
+.hero-content > p {
+  max-width: 620px;
+  color: #607187;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.hero-actions { display: flex; gap: 13px; margin: 28px 0 38px; }
+
+.secondary-button {
+  border: 1px solid #cbd8e4;
+  border-radius: 9px;
+  padding: 12px 21px;
+  color: #28445f;
+  background: #fff;
+  font-weight: 700;
+}
+
+.stats { display: flex; gap: 44px; }
+.stats h2 {
+  margin: 0;
+  color: #122b49;
+  font: 800 25px 'Manrope', sans-serif;
+}
+.stats p { margin: 4px 0; color: #77869a; font-size: 12px; }
+
+.hero-card {
+  padding: 38px;
+  background: #fff;
+  border: 1px solid #e5efef;
+  border-radius: 22px;
+  box-shadow: 0 25px 65px #173c5514;
+}
+
+.medical-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: #fff;
+  background: #0d9d93;
+  font-size: 29px;
+}
+
+.hero-card h2 {
+  margin: 22px 0 8px;
+  color: #173550;
+  font: 750 24px 'Manrope', sans-serif;
+}
+.hero-card > p {
+  color: #78899b;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+.care-item {
+  padding: 14px 0;
+  border-top: 1px solid #edf1f4;
+  color: #40586f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.features, .login-section {
+  padding: 82px 9%;
+  text-align: center;
+}
+
+.features h2, .login-section h2 {
+  margin: 13px 0 38px;
+  color: #142f4c;
+  font: 800 clamp(27px, 3vw, 38px) 'Manrope', sans-serif;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.feature-card {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e9eff4;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px #193c5510;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #0d9d93;
+  background: #e6f7f4;
+  font-size: 25px;
+}
+
+.feature-card h3 {
+  margin: 20px 0 9px;
+  color: #173550;
+  font: 700 20px 'Manrope', sans-serif;
+}
+.feature-card p, .login-section > p {
+  color: #74869a;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.login-section { background: #edf7f7; }
+.login-section h2 { margin-bottom: 8px; }
+
+.role-selector {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 28px 0 20px;
+}
+
+.role {
+  border: 1px solid #cbdcdd;
+  padding: 11px 24px;
+  border-radius: 30px;
+  color: #50657a;
+  background: #fff;
+  font-weight: 700;
+}
+.role.active {
+  color: #fff;
+  border-color: #0d9d93;
+  background: #0d9d93;
+}
+
+.selected-role {
+  max-width: 480px;
+  margin: auto;
+  padding: 28px;
+  border: 1px solid #dce9e8;
+  border-radius: 16px;
+  background: #fff;
+}
+.selected-role h3 {
+  margin: 0 0 8px;
+  color: #173550;
+  font: 700 22px 'Manrope', sans-serif;
+}
+.selected-role p {
+  margin-bottom: 22px;
+  color: #74869a;
+  font-size: 14px;
+}
+
+footer {
+  padding: 32px 9%;
+  text-align: center;
+  background: #122b49;
+  color: #c2d1df;
+}
+footer .logo { color: #fff; }
+footer p { margin: 10px 0 0; font-size: 12px; }
+
+@media (max-width: 850px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding: 65px 7%;
+  }
+  .hero-card { max-width: 550px; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .navbar { padding: 0 5%; }
+  .navbar nav { gap: 14px; }
+}
+
+@media (max-width: 520px) {
+  .navbar {
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 5%;
+  }
+  .navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .nav-button { padding: 10px 14px; }
+  .hero h1 { letter-spacing: -1.5px; }
+  .stats { gap: 20px; }
+  .stats h2 { font-size: 21px; }
+  .hero-card { padding: 26px; }
+  .features, .login-section { padding: 62px 6%; }
+}
+/* CARELOOP 360 - Patient Dashboard Layout */
+
+.patient-dashboard-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  min-height: 100vh;
+  background: #f4f9fc;
+  padding: 24px;
+  box-sizing: border-box;
+}/* CARELOOP 360 - Doctor Dashboard Layout */
+.doctor-dashboard-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  min-height: 100vh;
+  background: #f4f9fc;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* CARELOOP 360 - Doctor Sidebar */
+
+.doctor-sidebar {
+  background: #ffffff;
+  border: 1px solid #e2edf2;
+  border-radius: 18px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 48px);
+  box-sizing: border-box;
+}
+
+.doctor-main-content {
+  min-width: 0;
+}
+
+.doctor-sidebar-logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #153b70;
+  margin-bottom: 35px;
+}
+
+.doctor-sidebar-logo span {
+  color: #16a6a1;
+}
+
+.doctor-sidebar-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 10px 15px;
+}
+
+.doctor-sidebar-link {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #52677d;
+  padding: 14px 12px;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.doctor-sidebar-link:hover,
+.doctor-sidebar-link.active {
+  background: #eaf7f7;
+  color: #078d87;
+}
+
+.doctor-sidebar-logout {
+  margin-top: auto;
+  border: none;
+  background: #fff1f0;
+  color: #c2413b;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ADMIN DASHBOARD LAYOUT */
+.admin-dashboard-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  min-height: 100vh;
+  background: #f4f9fc;
+  padding: 24px;
+  box-sizing: border-box;
+}
+/* ADMIN SIDEBAR */
+.admin-sidebar {
+  background: #ffffff;
+  border: 1px solid #e2edf2;
+  border-radius: 18px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 48px);
+  box-sizing: border-box;
+}
+
+.admin-main-content {
+  min-width: 0;
+}
+
+.admin-sidebar-logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #153b70;
+  margin-bottom: 35px;
+}
+
+.admin-sidebar-logo span {
+  color: #16a6a1;
+}
+
+.admin-sidebar-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 10px 15px;
+}
+
+.admin-sidebar-link {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #52677d;
+  padding: 14px 12px;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.admin-sidebar-link:hover,
+.admin-sidebar-link.active {
+  background: #eaf7f7;
+  color: #078d87;
+}
+
+.admin-sidebar-logout {
+  margin-top: auto;
+  border: none;
+  background: #fff1f0;
+  color: #c2413b;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* ADMIN DASHBOARD RESPONSIVE */
+@media (max-width: 900px) {
+  .admin-dashboard-layout {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .admin-sidebar {
+    min-height: auto;
+  }
+
+  .admin-sidebar-logout {
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard-layout {
+    padding: 10px;
+    gap: 14px;
+  }
+
+  .admin-sidebar {
+    padding: 18px 12px;
+  }
+
+  .admin-main-content {
+    overflow-x: auto;
+  }
+}
+
+/* CARELOOP 360 - Patient Sidebar Styling */
+
+.patient-sidebar {
+  background: #ffffff;
+  border: 1px solid #e2edf2;
+  border-radius: 18px;
+  padding: 26px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-height: calc(100vh - 48px);
+  box-sizing: border-box;
+}
+
+.patient-main-content {
+  min-width: 0;
+}
+
+.patient-sidebar-logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #153b70;
+  margin: 0 8px 30px;
+}
+
+.patient-sidebar-logo span {
+  color: #16a6a1;
+}
+
+.patient-sidebar-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 10px 12px;
+}
+
+.patient-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #52677d;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.patient-sidebar-link span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  min-width: 22px;
+  font-size: 18px;
+}
+
+.patient-sidebar-link:hover,
+.patient-sidebar-link.active {
+  background: #eaf7f7;
+  color: #078d87;
+}
+
+.patient-sidebar-logout {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fff1f0;
+  color: #c2413b;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}

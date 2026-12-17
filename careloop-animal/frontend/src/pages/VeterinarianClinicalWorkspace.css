@@ -1,0 +1,27 @@
+.clinical-workspace {min-width:0;overflow-wrap:anywhere}
+.clinical-workspace fieldset {border:0;padding:0;margin:16px 0;min-width:0;display:grid;gap:16px}
+.clinical-workspace label {display:grid;gap:6px;font-weight:600;font-size:14px;min-width:0}
+.clinical-workspace input,.clinical-workspace select,.clinical-workspace textarea {box-sizing:border-box;width:100%;min-width:0;max-width:100%;padding:12px;border:1px solid #d8dcd3;border-radius:9px;background:#fffefa;color:#382e25;font:inherit}
+.clinical-workspace textarea {resize:vertical;min-height:80px}
+.clinical-workspace button {width:fit-content;max-width:100%;white-space:normal;padding:10px 16px;border:1px solid #526b50;border-radius:9px;background:#526b50;color:white;cursor:pointer;font:inherit}
+.clinical-workspace button:disabled {opacity:.45;cursor:not-allowed}
+.clinical-workspace button.clinical-secondary,.clinical-workspace button[aria-pressed="false"] {background:#fffefa;color:#526b50}
+.clinical-workspace button:focus-visible,.clinical-workspace summary:focus-visible {outline:3px solid #788f72;outline-offset:3px}
+.clinical-workspace form,.clinical-workspace .clinical-item {display:grid;gap:12px;padding:18px;border:1px solid #e9e2d8;border-radius:14px;background:#fffefa;min-width:0;max-width:100%;box-sizing:border-box}
+.clinical-workspace h3,.clinical-workspace h4,.clinical-workspace p {overflow-wrap:anywhere;margin-block:4px}
+.clinical-workspace dl {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px;margin:0}
+.clinical-workspace dl>div,.clinical-compare-grid>div {min-width:0}
+.clinical-workspace dt,.clinical-meta,.clinical-workspace small {font-size:12px;color:#81786d}
+.clinical-workspace dd,.clinical-comparison p {margin:4px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.clinical-actions,.clinical-heading {display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.clinical-heading {justify-content:space-between;margin-bottom:16px}
+.clinical-workspace .clinical-dialog {box-sizing:border-box;width:min(760px,calc(100% - 24px));max-width:calc(100% - 24px);max-height:88dvh;overflow:auto;overscroll-behavior:contain;padding:20px;border:1px solid #e9e2d8;border-radius:16px;background:#f8f5ef;color:#382e25;margin:auto;box-shadow:0 16px 60px #382e2533}
+.clinical-dialog::backdrop {background:#25251f88}
+.clinical-dialog .clinical-item+.clinical-item {margin-top:12px}
+.clinical-dialog form {padding:14px}
+.clinical-dialog form fieldset {margin:0}
+.clinical-workspace summary {cursor:pointer;color:#526b50;font-weight:600;padding:8px 0}
+.clinical-comparison {border-top:1px solid #e9e2d8;padding:12px 0;min-width:0}
+.clinical-compare-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:10px;margin-top:8px}
+.clinical-compare-grid>div {padding:10px;border-radius:8px;background:#f8f5ef}
+@media(max-width:600px){.clinical-workspace .clinical-item{padding:12px}.clinical-workspace .clinical-dialog{padding:12px;max-height:92dvh}.clinical-workspace dl,.clinical-compare-grid{grid-template-columns:minmax(0,1fr)}.clinical-actions button{flex:1 1 auto}.clinical-dialog form{padding:10px}}

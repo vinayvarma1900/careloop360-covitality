@@ -1,0 +1,52 @@
+# Dependencies and build output
+node_modules/
+target/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Database backups and local databases
+*.dump
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+
+# Private medical data
+uploads/
+documents/
+*.pdf
+
+# Temporary files and backups
+*.zip
+*.bak
+*.log
+*.tmp
+*.csv
+*_review.txt
+*_source.txt
+*_context.txt
+animal360_directory_*.txt
+cp.txt
+
+# Local utilities requiring security review
+PasswordGenerator.java
+PasswordHashGenerator.java
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

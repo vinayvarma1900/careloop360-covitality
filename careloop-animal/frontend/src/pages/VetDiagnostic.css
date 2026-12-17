@@ -1,0 +1,7 @@
+.vet-directory-page .directory-tabs { display: flex; flex-wrap: wrap; gap: 12px; }
+.vet-directory-page .directory-tabs button { min-width: 0; max-width: 100%; white-space: normal; cursor: pointer; }
+.vet-directory-page .animal-profile-card { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .vet-directory-page .directory-tabs { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .vet-directory-page .directory-tabs button { width: 100%; }
+}

@@ -1,0 +1,69 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Private medical files
+private_storage/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local project backups
+backup_before_next_phase/
+
+# Local frontend backups
+frontend/src/App_backup.jsx
+frontend/src/App_before_care_gap_integration.jsx
+
+# Additional security protection
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.dump
+*.backup
+*.bak
+*.zip
+*.tmp
+*.pdf
+*.csv
+uploads/
+documents/
+human_frontend_backup_*/
+*_backup/
+*_backup_*/
+*_review.txt
+*_source.txt
+*_context.txt
+
+# Legacy source code backups
+*_before_*.py
+*_before_*.jsx
+*.location-autocomplete-backup
+*-backup

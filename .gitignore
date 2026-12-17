@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Databases and private healthcare data
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.csv
+private_storage/
+uploads/
+documents/
+
+# Dependencies and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+target/
+dist/
+build/
+
+# Backups and temporary files
+*.zip
+*.backup
+*.backup.*
+*.bak
+*.log
+*.tmp
+*_backup*
+*_review.txt
+*_source.txt
+*_context.txt
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
